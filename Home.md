@@ -17,7 +17,9 @@ It is a mash-up of features, which includes:
 The project started in 2016, on the 30th of January, and it has been active ever since.
 
 It has around 67 contributors and 306 issues closed. The project is at a maintenance stage, for now, focusing more on improving the users experience, rather than adding new features.
-![](https://imgur.com/nbS7dNT)
+
+![](https://i.imgur.com/k4uc7K0.png)
+
 
 ## How important is it?
 
