@@ -26,7 +26,7 @@ This bug doesn’t allow users with old smartphones, specifical users with Andro
 
 ## Fix #645: Timezone Feature Fixed In TimezoneListViewActivity.java 
 
-[https://github.com/project-travel-mate/Travel-Mate/pull/658](https://github.com/project-travel-mate/Travel-Mate/pull/658]
+* [https://github.com/project-travel-mate/Travel-Mate/pull/658](https://github.com/project-travel-mate/Travel-Mate/pull/658)
 
 ## Description
 
