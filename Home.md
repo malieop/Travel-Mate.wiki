@@ -27,7 +27,7 @@ It uses a community of sharing experiences between travelers, to create recommen
 
 ## What is it good for?
 
-The main objective is to help travellers organize their trip, free of charge.
+The main objective is to help travelers organize their trip, free of charge.
 
 ## what are the technologies involved (programming languages, libraries, desktop vs web-based, etc.)?
 
@@ -49,7 +49,7 @@ The technologies involved are Java as for programing language. It has a set of d
 + [Timeline View](https://github.com/vipulasri/Timeline-View)
 + [Spotlight](https://github.com/TakuSemba/Spotlight)
 
-## Are there many issues to fix?
+## Are there any issues to fix?
 
 The project right now has 35 issues open.
 
