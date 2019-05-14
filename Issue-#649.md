@@ -50,4 +50,4 @@ We used three smartphones to test the changes. One with Android API 27, another 
 
 ## UML
 
-
+![Imgur](https://i.imgur.com/KxcBLD9.jpg)
