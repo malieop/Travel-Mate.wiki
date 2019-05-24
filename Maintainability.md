@@ -1,0 +1,15 @@
+In the Travel-Mate project, we found it was relatively easy and simple to be able to participate both on the sense of having a lot of features/faults that we could intervene and also there wasn't an enormous number of people participating.
+
+The first issue was the most complicated one since the problem we were fixing required us to read previous documentation and understand the logic behind the already implemented methodology. Also, since we just downloaded the project we also had to understand the overall architecture and methodology on the project. Still, after some study and exploring, we developed and submitted the solution which was approved.
+
+The second issue was more simple and easy for us. We already had studied the project and understood the ins and outs which allowed us to work more swiftly. This issue was solved quickly and effectively and our push request was also quickly accepted.
+
+**Source-code:** A
+**Community Support:** B
+**Documentation:** Na
+
+We gave **Source-code** an A due to the app had a very clean and self-explanatory code and ran a static analysis tool that made all the users write and create code in a similar way. This resulted in a very clean and uniform source-code and as developers that does a lot of difference.
+
+We gave **Community Support** a B because they took two days to answer to our questions. Aside from that waiting time, they were very friendly and straightforward making the push process quick and light.
+
+Last, we gave **Documentation** Na primarily because we never had to use it in order to progress in the project, therefore we had no interaction with it and don't know the quality of it.
