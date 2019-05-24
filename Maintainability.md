@@ -5,7 +5,9 @@ The first issue was the most complicated one since the problem we were fixing re
 The second issue was more simple and easy for us. We already had studied the project and understood the ins and outs which allowed us to work more swiftly. This issue was solved quickly and effectively and our push request was also quickly accepted.
 
 **Source-code:** A
+
 **Community Support:** B
+
 **Documentation:** Na
 
 We gave **Source-code** an A due to the app had a very clean and self-explanatory code and ran a static analysis tool that made all the users write and create code in a similar way. This resulted in a very clean and uniform source-code and as developers that does a lot of difference.
