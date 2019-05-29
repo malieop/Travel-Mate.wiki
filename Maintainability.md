@@ -18,7 +18,7 @@ We gave **Community Support** a B because they took two days to answer to our qu
 
 
 **Contributing** was easy due to their contributing guidelines, where they explain the steps we need to take before any contribution, working on existing issues, creating feature requests or bug reports. These guidelines are enforced through commits best practices, also explained by them.
-They have their own code of conduct, which contributors should follow, focusing on being respectful whith others, even if they have a different point of view and helping the community.
+They have their own code of conduct, which contributors should follow, focusing on being respectful whith others, even if they have a different point of view. Their focus goes into what is best for the community.
 
 
 Last, we gave **Documentation** Na primarily because we never had to use it in order to progress in the project, therefore we had no interaction with it and don't know the quality of it.
